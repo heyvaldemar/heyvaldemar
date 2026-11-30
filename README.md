@@ -130,6 +130,6 @@ Docker Captain · CNCF Ambassador · IBM Champion
 
 *The Verdict: production-tested analysis on YouTube.*
 
-[YouTube](https://www.youtube.com/@valdemar_ai?sub_confirmation=1) · [Blog](https://heyvaldemar.com) · [LinkedIn](https://www.linkedin.com/in/heyvaldemar/)
+[YouTube](https://www.youtube.com/@heyvaldemar?sub_confirmation=1) · [Blog](https://heyvaldemar.com) · [LinkedIn](https://www.linkedin.com/in/heyvaldemar/)
 
 </div>
