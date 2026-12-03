@@ -92,7 +92,7 @@ What I recommend here, I have run myself, and the evidence is linked.
 - **Platform Engineering:** [One pull request, two walls: Onboarding teams onto a shared EKS platform](https://platformengineering.org/blog/one-pull-request-two-walls-onboarding-teams-shared-eks-platform) (November 2026), onboarding a team onto a shared EKS platform behind an allow-list Argo CD project and sync impersonation, tested on kind in CI
 - **Book:** Technical Editor of [Docker and Kubernetes Security](https://dev.to/docker/i-just-published-my-book-docker-and-kubernetes-security-17lo) (2025), a [DevOps Dozen 2025 finalist](https://devops.com/devops-dozen-2025-finalists-announced/) for Best DevOps Book of the Year; Amazon credits me as [Editor](https://www.amazon.com/dp/B0FJY9DJR4)
 - **Cypress:** [Ambassador Spotlight](https://www.cypress.io/blog/cypress-ambassador-spotlight-vladimir-mikhalev) · three articles for [Cypress on DEV](https://dev.to/cypress)
-- **Open source:** [70+ deployment blueprints](https://github.com/heyvaldemar) · [1.8M+ Docker Hub pulls (aws-kubectl)](https://hub.docker.com/r/heyvaldemar/aws-kubectl), the default image of the ECR registry helper in [OpenMetadata's Helm chart](https://github.com/open-metadata/hybrid-ingestion-runner-helm-chart/blob/main/charts/hybrid-ingestion-runner/values.yaml)
+- **Open source:** [70+ deployment blueprints](https://github.com/heyvaldemar) · [1.9M+ Docker Hub pulls (aws-kubectl)](https://hub.docker.com/r/heyvaldemar/aws-kubectl), the default image of the ECR registry helper in [OpenMetadata's Helm chart](https://github.com/open-metadata/hybrid-ingestion-runner-helm-chart/blob/main/charts/hybrid-ingestion-runner/values.yaml)
 
 ---
 
