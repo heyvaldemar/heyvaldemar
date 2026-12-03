@@ -38,7 +38,7 @@ Models will get smarter. The question stays: what may a machine do, and who prov
 Open-source products:
 
 - **[oxy-llm-gateway](https://github.com/heyvaldemar/oxy-llm-gateway)**, a self-hosted LLM gateway co-authored with [DevOpsPink](https://github.com/DevOpsPink): per-project budgets, data loss prevention, a kill switch and an audit row for every request.
-- **[live-office](https://github.com/heyvaldemar/live-office)**: every AI agent session as a person at a desk in a pixel-art office, on a TV or a monitor, while what leaves each machine is one signed datagram of eight fields. A check anyone can run plants secrets in 51 hook events from eight CLIs, and none comes back.
+- **[live-office](https://github.com/heyvaldemar/live-office)**: every AI agent session as a person at a desk in a pixel-art office, on any screen, while what leaves each machine is one signed datagram of eight fields. A check anyone can run plants secrets in 51 hook events from eight CLIs, and none comes back.
 
 **[Everything else, with what each one found](https://heyvaldemar.com/work/)** · reported upstream to [gVisor](https://github.com/gvisor/gvisor/issues/15756), [Kyverno](https://github.com/kyverno/kyverno/issues/18023) (fixed in [1.20.0](https://github.com/kyverno/kyverno/releases/tag/v1.20.0)), [Trivy](https://github.com/aquasecurity/trivy/discussions/11403), [kube-network-policies](https://github.com/kubernetes-sigs/kube-network-policies/issues/452), [Docker Sandboxes](https://github.com/docker/sbx-releases/issues/818) (fixed) and [Docker Hardened Images](https://github.com/docker-hardened-images/catalog/pull/685)
 
