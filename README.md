@@ -78,7 +78,7 @@ What I recommend here, I have run myself, and the evidence is linked.
 
 > *"Vladimir has exceptional ability to get from vague problem description to a design that fits the real world situation. He plainly explains trade-offs so they are understandable to both engineering and non-engineering audience."*
 >
-> **Marek Ovcacek**, former Field CTO at a data-management software company ([recommendation on LinkedIn](https://www.linkedin.com/in/heyvaldemar/details/recommendations/))
+> **Marek Ovcacek**, former Field CTO at Ataccama ([recommendation on LinkedIn](https://www.linkedin.com/in/heyvaldemar/details/recommendations/))
 
 **Snyk Ambassador Award finalist (2023)** · [Every recommendation and named reference, with linked proof](https://heyvaldemar.com/provenance/)
 
