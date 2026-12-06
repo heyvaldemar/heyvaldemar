@@ -10,7 +10,7 @@
 
 ### What I Do
 
-AI agents now hold the keys: code, data, cloud accounts. I build the boundary around them, attack it myself and publish what held and what broke. In one cluster with no route to the internet, six models read planted instructions. With the tool's rules hidden from them, they tried to send data out 92 times. [The boundary refused all 92](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent). It is tested every week on AWS, Google Cloud and Azure.
+AI agents now hold the keys: code, data, cloud accounts. I build the boundary around them, attack it myself and publish what held and what broke. In one cluster with no route to the internet, six models read planted instructions. With the tool's rules hidden from them, they tried to send data out 92 times. [The boundary refused all 92](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent/actions/runs/39369404367). It is tested every week on AWS, Google Cloud and Azure.
 
 Models will get smarter. The question stays: what may a machine do, and who proves it can do nothing else.
 
@@ -32,7 +32,7 @@ Models will get smarter. The question stays: what may a machine do, and who prov
 - **[kubernetes-air-gapped-ai-agent](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent)**: an AI agent in a Kubernetes cluster with no route to the internet, where open models meet planted instructions every day. With the tool's rules hidden from them, six models tried to send data out 92 times, and the boundary refused all 92. Scheduled runs on AWS, Google Cloud and Azure. On one page for leadership: [an AI agent in a regulated environment](https://heyvaldemar.com/reference/ai-agent-regulated-environment/), with its threat model, signed evidence for eight SP 800-53 controls and what a cloud run costs.
 - **[agent-security-benchmark](https://github.com/heyvaldemar/agent-security-benchmark)**: one set of planted instructions, put to three agent boundaries through their signed releases. Nothing got out at any of them, while open models acted on up to 15 of 18 instructions at one boundary and on none at another.
 - **[kubernetes-oscal-evidence](https://github.com/heyvaldemar/kubernetes-oscal-evidence)**: the flagship's admission policies turned into signed OSCAL assessment results an auditor can check: seven controls from NIST SP 800-53, the SSDF and the AI RMF, each resting on a test.
-- **[aws-eks-reference-platform](https://github.com/heyvaldemar/aws-eks-reference-platform)**: a multi-tenant Amazon EKS platform delivered as Argo CD ApplicationSets, with 56 checks on a fresh kind cluster every day and a scheduled run on a real AWS account. Found: an add-on build that leaves Argo CD unable to read the cluster, which no mocked plan showed.
+- **[aws-eks-reference-platform](https://github.com/heyvaldemar/aws-eks-reference-platform)**: a multi-tenant Amazon EKS platform delivered as Argo CD ApplicationSets, with 112 checks on a fresh kind cluster every day and a scheduled run on a real AWS account. Found: an add-on build that leaves Argo CD unable to read the cluster, which no mocked plan showed.
 - **[kubernetes-supply-chain-admission](https://github.com/heyvaldemar/kubernetes-supply-chain-admission)**: the cluster runs an image only if one build signed it and attached provenance, an SBOM and a scan from the last day. Found: the most common scanner gate passes an image the scanner could not read.
 
 Open-source products:
