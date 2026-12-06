@@ -50,7 +50,7 @@ Open-source products:
 
 I build the platforms, run the company-wide systems on top of them, and am the sole IT and DevOps engineer for North America. I run the infrastructure my frameworks are tested against: container orchestration, zero-trust governance, AI-augmented platform engineering and multi-region cloud architecture on AWS. I also build internal applications with AI coding agents to replace paid SaaS subscriptions.
 
-Since 2019 I have helped enterprise customers deploy a data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs; today I am the Kubernetes and cloud expert for North America, advise customers' engineers on Terraform, CI/CD and GitOps, and answer customer security questionnaires. I built and run the Professional Services GitLab.
+Since 2019 I have helped enterprise customers deploy Ataccama's data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs; today I am the Kubernetes and cloud expert for North America, advise customers' engineers on Terraform, CI/CD and GitOps, and answer customer security questionnaires. I built and run the Professional Services GitLab.
 
 Earlier: operations and support roles at IBM, IPONWEB, Amazon and Thales (2016–2019).
 
@@ -88,7 +88,7 @@ What I recommend here, I have run myself, and the evidence is linked.
 
 *Selected publications on vendor platforms*
 
-- **Docker Enterprise Case Study:** [25% Cost Savings via Container-First Strategy](https://www.docker.com/customer-stories/beauty-giant)
+- **Docker Enterprise Case Studies:** [How Ataccama Accelerated Its AI Journey with Docker](https://www.docker.com/customer-stories/ataccama), deployments 75% faster on 40% fewer servers, with me as the customer-side voice · [25% Cost Savings via Container-First Strategy](https://www.docker.com/customer-stories/beauty-giant)
 - **Docker Official Blog:** eight articles, the latest [The Untrusted Autonomous Workload: How AI Coding Agents Reshape What Isolation Has to Do](https://www.docker.com/blog/untrusted-autonomous-workload-ai-sandboxes/) ([all of them](https://www.docker.com/contributors/vladimir-mikhalev/))
 - **Shared by Docker:** Docker, Inc. [shared on LinkedIn](https://www.linkedin.com/posts/docker-hub-immutable-tags-the-image-that-share-7532443276423905280-ctXv/) (28 November 2026) my post [Docker Hub Immutable Tags: The Image That Shipped Before It Was Signed](https://heyvaldemar.com/docker-hub-immutable-tags-unsigned-release/), naming me as a Docker Captain
 - **AWS Community Builders Spotlight:** the program's [weekly spotlight](https://builder.aws.com/content/3MvVk751hvw9AimVkb9BC44UsNr/aws-community-builders-spotlight-november-23rd-edition) (edition of 23 November 2026) listed my post [EKS Validation on a Real AWS Account](https://heyvaldemar.com/eks-validation-real-aws-account-cost/)
