@@ -12,6 +12,8 @@
 
 AI agents now hold the keys: code, data, cloud accounts. I build the boundary around them, attack it myself and publish what held and what broke. In one cluster with no route to the internet, six models read planted instructions. With the tool's rules hidden from them, they tried to send data out 92 times. [The boundary refused all 92](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent/actions/runs/39369404367). It is tested every week on AWS, Google Cloud and Azure.
 
+These are reference builds: they run in CI and on scheduled cloud runs, in production nowhere. The attacks and the boundary are both mine, and no outside assessor has reviewed them.
+
 Models will get smarter. The question stays: what may a machine do, and who proves it can do nothing else.
 
 
@@ -48,9 +50,13 @@ Open-source products:
 
 *Where the decisions come from*
 
-I build the platforms, run the company-wide systems on top of them, and am the sole IT and DevOps engineer for North America. I run the infrastructure my frameworks are tested against: container orchestration, zero-trust governance, AI-augmented platform engineering and multi-region cloud architecture on AWS. I also build internal applications with AI coding agents to replace paid SaaS subscriptions.
+Senior DevOps Engineer at Ataccama since October 2019, in Prague, then Toronto from 2021.
 
-Since 2019 I have helped enterprise customers deploy Ataccama's data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs; today I am the Kubernetes and cloud expert for North America, advise customers' engineers on Terraform, CI/CD and GitOps, and answer customer security questionnaires. I built and run the Professional Services GitLab.
+Since then I have helped its enterprise customers deploy the data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs: dozens of customers, more than 100 deployments. Today I am the Kubernetes and cloud expert for North America, advise customers' engineers on Terraform, CI/CD and GitOps, and answer customer security questionnaires. I built and run the Professional Services GitLab.
+
+I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama): deployments 75% faster on 40% fewer servers.
+
+I am the sole IT and DevOps engineer for North America: I build the platforms and run the company-wide systems on top of them. I also build internal applications with AI coding agents to replace paid SaaS subscriptions.
 
 Earlier: operations and support roles at IBM, IPONWEB, Amazon and Thales (2016–2019).
 
