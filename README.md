@@ -22,7 +22,7 @@ Models will get smarter. The question stays: what may a machine do, and who prov
 
 *Where the decisions come from*
 
-Senior DevOps Engineer at Ataccama (official title: Senior System Administrator / DevOps Engineer), since October 2019, in Prague, then Toronto from 2021.
+Senior DevOps Engineer at Ataccama. With the company since October 2019, in Prague, then Toronto from 2021.
 
 Since then I have helped its enterprise customers deploy the data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs: dozens of customers, more than 100 deployments. Today I cover Kubernetes and cloud for customers in North America: I advise their engineers on Terraform, CI/CD and GitOps and answer their security questionnaires. I built and run the Professional Services GitLab, which holds CI/CD projects for more than 300 customers.
 
