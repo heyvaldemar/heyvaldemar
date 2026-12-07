@@ -16,6 +16,23 @@ These are reference builds: they run in CI and on scheduled cloud runs, in produ
 
 Models will get smarter. The question stays: what may a machine do, and who proves it can do nothing else.
 
+---
+
+### Production Background
+
+*Where the decisions come from*
+
+Senior DevOps Engineer at Ataccama since October 2019, in Prague, then Toronto from 2021.
+
+Since then I have helped its enterprise customers deploy the data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs: dozens of customers, more than 100 deployments. Today I cover Kubernetes and cloud for customers in North America: I advise their engineers on Terraform, CI/CD and GitOps and answer their security questionnaires. I built and run the Professional Services GitLab.
+
+I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama): deployments 75% faster on 40% fewer servers.
+
+I am the sole IT and DevOps engineer for North America: I build the platforms and run the company-wide systems on top of them. I also build internal applications with AI coding agents to replace paid SaaS subscriptions.
+
+Earlier: operations and support roles at IBM, IPONWEB, Amazon and Thales (2016–2019).
+
+What I recommend here, I have run myself, and the evidence is linked.
 
 ---
 
@@ -43,24 +60,6 @@ Open-source products:
 - **[live-office](https://github.com/heyvaldemar/live-office)**: every AI agent session as a person at a desk in a pixel-art office, on any screen, while what leaves each machine is one signed datagram of eight fields. A check anyone can run plants secrets in 51 hook events from eight CLIs, and none comes back.
 
 **[Everything else, with what each one found](https://heyvaldemar.com/work/)** · reported upstream to [gVisor](https://github.com/gvisor/gvisor/issues/15756), [Kyverno](https://github.com/kyverno/kyverno/issues/18023) (fixed in [1.20.0](https://github.com/kyverno/kyverno/releases/tag/v1.20.0)), [Trivy](https://github.com/aquasecurity/trivy/discussions/11403), [kube-network-policies](https://github.com/kubernetes-sigs/kube-network-policies/issues/452), [Docker Sandboxes](https://github.com/docker/sbx-releases/issues/818) (fixed) and [Docker Hardened Images](https://github.com/docker-hardened-images/catalog/pull/685)
-
----
-
-### Production Background
-
-*Where the decisions come from*
-
-Senior DevOps Engineer at Ataccama since October 2019, in Prague, then Toronto from 2021.
-
-Since then I have helped its enterprise customers deploy the data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs: dozens of customers, more than 100 deployments. Today I am the Kubernetes and cloud expert for North America, advise customers' engineers on Terraform, CI/CD and GitOps, and answer customer security questionnaires. I built and run the Professional Services GitLab.
-
-I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama): deployments 75% faster on 40% fewer servers.
-
-I am the sole IT and DevOps engineer for North America: I build the platforms and run the company-wide systems on top of them. I also build internal applications with AI coding agents to replace paid SaaS subscriptions.
-
-Earlier: operations and support roles at IBM, IPONWEB, Amazon and Thales (2016–2019).
-
-What I recommend here, I have run myself, and the evidence is linked.
 
 ---
 
