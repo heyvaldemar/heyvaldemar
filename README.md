@@ -26,7 +26,7 @@ Senior DevOps Engineer at Ataccama since October 2019, in Prague, then Toronto f
 
 Since then I have helped its enterprise customers deploy the data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs: dozens of customers, more than 100 deployments. Today I cover Kubernetes and cloud for customers in North America: I advise their engineers on Terraform, CI/CD and GitOps and answer their security questionnaires. I built and run the Professional Services GitLab.
 
-I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama): deployments 75% faster on 40% fewer servers.
+I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama) that names me. Its figures, for a company of 501 to 1,000 people with more than 200 customers: deployments 75% faster, development to production 50% faster, 40% fewer servers, 33% less CPU per application.
 
 I am the sole IT and DevOps engineer for North America: I build the platforms and run the company-wide systems on top of them. I also build internal applications with AI coding agents to replace paid SaaS subscriptions.
 
