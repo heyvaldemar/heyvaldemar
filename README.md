@@ -22,17 +22,17 @@ Models will get smarter. The question stays: what may a machine do, and who prov
 
 *Where the decisions come from*
 
-Senior DevOps Engineer at Ataccama since October 2019, in Prague, then Toronto from 2021.
+Senior DevOps Engineer at Ataccama (official title: Senior System Administrator / DevOps Engineer), since October 2019, in Prague, then Toronto from 2021.
 
 Since then I have helped its enterprise customers deploy the data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs: dozens of customers, more than 100 deployments. Today I cover Kubernetes and cloud for customers in North America: I advise their engineers on Terraform, CI/CD and GitOps and answer their security questionnaires. I built and run the Professional Services GitLab, which holds CI/CD projects for more than 300 customers.
 
-I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama) that names me. Its figures, for a company of 501 to 1,000 people with more than 200 customers in North America, EMEA and APAC: deployments 75% faster, development to production 50% faster, application scaling time cut by 66%, double the application instances, 40% fewer servers, 33% less CPU per application.
+I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama) that names me. Its figures, for a company of 501 to 1,000 people with more than 200 active customers in North America, EMEA and APAC: deployments 75% faster, development to production 50% faster, application scaling time cut by 66%, double the application instances, 40% fewer servers, 33% less CPU per application.
 
 The move took two years, 2020 to 2022, and no release stopped for it. A core of four engineers set the standard and brought the product teams over in waves; the platform choice, the reference images and the Compose files were mine. Two things were done twice. The first images were the monolith in a container, heavy and slow to start, and the build was redone around separate services. And teams resisted orchestration until Compose gave them one YAML file that brought a database or a message queue up in minutes.
 
 I am the sole IT and DevOps engineer for North America: I build the platforms and run the company-wide systems on top of them. I architected the zero-downtime move of the North American headquarters' infrastructure: redundant backbone, physical datacenter, core network cutover. I also build internal applications with AI coding agents to replace paid SaaS subscriptions. Along the way I have mentored about ten engineers on DevOps and GitOps.
 
-Before that, 2016–2019: at Thales (Gemalto) I kept critical infrastructure services running on fleets of servers across several AWS regions, and contributed to the design and running of the security reviews and tests of a critical group of AWS production services (2018–2019). Earlier: operations and support roles at Amazon (2018), IPONWEB (2017) and IBM (2016–2017).
+Before that, 2016–2019: at Thales (Gemalto), August 2018 to May 2019, I kept critical infrastructure services running on fleets of servers across several AWS regions, and contributed to the design and running of the security reviews and tests of a critical group of AWS production services. Earlier: operations and support roles at Amazon (January to July 2018), IPONWEB (June to December 2017) and IBM (May 2016 to March 2017).
 
 What I recommend here, I have run myself, and the evidence is linked.
 
@@ -95,7 +95,7 @@ Open-source products:
 
 *Selected publications on vendor platforms*
 
-- **Docker Enterprise Case Studies:** [How Ataccama Accelerated Its AI Journey with Docker](https://www.docker.com/customer-stories/ataccama), deployments 75% faster on 40% fewer servers, with me as the customer-side voice · [25% Cost Savings via Container-First Strategy](https://www.docker.com/customer-stories/beauty-giant)
+- **Docker Enterprise Case Studies:** [How Ataccama Accelerated Its AI Journey with Docker](https://www.docker.com/customer-stories/ataccama), with me as the customer-side voice; the move and its figures are above · [25% Cost Savings via Container-First Strategy](https://www.docker.com/customer-stories/beauty-giant)
 - **Docker Official Blog:** eight articles, the latest [The Untrusted Autonomous Workload: How AI Coding Agents Reshape What Isolation Has to Do](https://www.docker.com/blog/untrusted-autonomous-workload-ai-sandboxes/) ([all of them](https://www.docker.com/contributors/vladimir-mikhalev/))
 - **Shared by Docker:** Docker, Inc. [shared on LinkedIn](https://www.linkedin.com/posts/docker-hub-immutable-tags-the-image-that-share-7532443276423905280-ctXv/) (28 November 2026) my post [Docker Hub Immutable Tags: The Image That Shipped Before It Was Signed](https://heyvaldemar.com/docker-hub-immutable-tags-unsigned-release/), naming me as a Docker Captain
 - **AWS Community Builders Spotlight:** the program's [weekly spotlight](https://builder.aws.com/content/3MvVk751hvw9AimVkb9BC44UsNr/aws-community-builders-spotlight-november-23rd-edition) (edition of 23 November 2026) listed my post [EKS Validation on a Real AWS Account](https://heyvaldemar.com/eks-validation-real-aws-account-cost/)
