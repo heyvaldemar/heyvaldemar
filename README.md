@@ -30,7 +30,7 @@ I moved the company's own infrastructure from on-premises servers to AWS, Azure 
 
 I am the sole IT and DevOps engineer for North America: I build the platforms and run the company-wide systems on top of them. I also build internal applications with AI coding agents to replace paid SaaS subscriptions.
 
-Earlier: operations and support roles at IBM, IPONWEB, Amazon and Thales (2016–2019).
+Before that, 2016–2019: at Thales (Gemalto) I kept critical infrastructure services running on fleets of servers across several AWS regions, and contributed to the design and running of the security reviews and tests of a critical group of AWS production services (2018–2019). Earlier: operations and support roles at Amazon (2018), IPONWEB (2017) and IBM (2016–2017).
 
 What I recommend here, I have run myself, and the evidence is linked.
 
