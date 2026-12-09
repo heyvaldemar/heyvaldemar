@@ -79,6 +79,10 @@ Open-source products:
 >
 > **Scott Johnston**, CEO, Docker (2019–2025)
 
+> *"When our own DevOps and web development articles needed a technical review, we asked Vladimir. He read them for accuracy, identified what was missing, such as signing and scanning images in the security sections, and his reviews came back quickly even as he was juggling other priorities."*
+>
+> **Jennifer Kohl**, Program Manager, Community Programs, Docker ([recommendation on LinkedIn](https://www.linkedin.com/in/heyvaldemar/details/recommendations/))
+
 > *"Vladimir consistently ranked among the top three for sustained contribution in a program that had over 50 ambassadors across all continents at its peak at the time … He is one of the strongest security practitioners I have worked with anywhere."*
 >
 > **Gérald Crescione**, Head of AI Security Engineers Community, Snyk ([recommendation on LinkedIn](https://www.linkedin.com/in/heyvaldemar/details/recommendations/))
