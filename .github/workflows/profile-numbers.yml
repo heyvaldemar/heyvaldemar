@@ -37,6 +37,8 @@ on:
       - ".github/workflows/profile-numbers.yml"
       - "scripts/profile_numbers.py"
       - "scripts/test_profile_numbers.py"
+      - "scripts/check_surfaces.py"
+      - "scripts/test_check_surfaces.py"
       - "README.md"
 
 permissions:
