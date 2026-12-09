@@ -79,7 +79,7 @@ Open-source products:
 >
 > **Scott Johnston**, CEO, Docker (2019–2025)
 
-> *"When our own DevOps and web development articles needed a technical review, we asked Vladimir. He read them for accuracy, identified what was missing, such as signing and scanning images in the security sections, and his reviews came back quickly even as he was juggling other priorities."*
+> *"When it comes to community writers on our blog, I can always count on Vladimir to provide well-written and engaging content: one of his posts passed 44,000 page views. When our own DevOps and web development articles needed a technical review, we asked Vladimir. He read them for accuracy, identified what was missing, such as signing and scanning images in the security sections, and his reviews came back quickly even as he was juggling other priorities."*
 >
 > **Jennifer Kohl**, Program Manager, Community Programs, Docker ([recommendation on LinkedIn](https://www.linkedin.com/in/heyvaldemar/details/recommendations/))
 
