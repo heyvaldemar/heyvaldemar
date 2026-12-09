@@ -40,7 +40,7 @@ What I recommend here, I have run myself, and the evidence is linked.
 
 ### Community Titles
 
-11 vendor community titles, each awarded by the vendor's own program. [One of fewer than 250 Docker Captains worldwide](https://www.docker.com/community/captains/).
+11<!--pn:programs--> vendor community titles, each awarded by the vendor's own program. [One of fewer than 250 Docker Captains worldwide](https://www.docker.com/community/captains/).
 
 [Docker Captain](https://www.docker.com/contributors/vladimir-mikhalev/) · [CNCF Ambassador (2026–2028)](https://www.cncf.io/people/ambassadors/?p=vladimir-mikhalev) · [IBM Champion](https://www.credly.com/badges/c0b85821-c9f1-4446-a9af-6d43f67b893f) · [AWS Community Builder](https://builder.aws.com/community/@heyvaldemar) · [HashiCorp Ambassador (2024–2025)](https://www.hashicorp.com/en/ambassador/directory?q=mikhalev) · [Platform Engineering Ambassador](https://platformengineering.org/ambassador-program) · [Snyk Ambassador (2023–2026)](https://heyvaldemar.com/provenance/#gerald-crescione) · [Cypress Ambassador](https://www.cypress.io/ambassadors#ambassadors-profiles) · [GitKraken Ambassador](https://www.gitkraken.com/meet-the-gitkraken-ambassadors) · [Notion Ambassador](https://www.notion.so/notion/Notion-Ambassador-Program-45448f9b8e704c7bab254bd505c4717c) · [Coder Champion](https://coder.com/coder-champions)
 
@@ -96,13 +96,13 @@ Open-source products:
 *Selected publications on vendor platforms*
 
 - **Docker Enterprise Case Studies:** [How Ataccama Accelerated Its AI Journey with Docker](https://www.docker.com/customer-stories/ataccama), with me as the customer-side voice; the move and its figures are above · [25% Cost Savings via Container-First Strategy](https://www.docker.com/customer-stories/beauty-giant)
-- **Docker Official Blog:** nine articles, the latest [How to Use Docker Sandboxes with Aider](https://www.docker.com/blog/docker-sandboxes-aider/) ([all of them](https://www.docker.com/contributors/vladimir-mikhalev/))
+- **Docker Official Blog:** nine<!--pn:articles_word--> articles, the latest [How to Use Docker Sandboxes with Aider](https://www.docker.com/blog/docker-sandboxes-aider/) ([all of them](https://www.docker.com/contributors/vladimir-mikhalev/))
 - **Shared by Docker:** Docker, Inc. [shared on LinkedIn](https://www.linkedin.com/posts/docker-hub-immutable-tags-the-image-that-share-7532443276423905280-ctXv/) (28 November 2026) my post [Docker Hub Immutable Tags: The Image That Shipped Before It Was Signed](https://heyvaldemar.com/docker-hub-immutable-tags-unsigned-release/), naming me as a Docker Captain
 - **AWS Community Builders Spotlight:** the program's [weekly spotlight](https://builder.aws.com/content/3MvVk751hvw9AimVkb9BC44UsNr/aws-community-builders-spotlight-november-23rd-edition) (edition of 23 November 2026) listed my post [EKS Validation on a Real AWS Account](https://heyvaldemar.com/eks-validation-real-aws-account-cost/)
 - **Platform Engineering:** [One pull request, two walls: Onboarding teams onto a shared EKS platform](https://platformengineering.org/blog/one-pull-request-two-walls-onboarding-teams-shared-eks-platform) (November 2026), onboarding a team onto a shared EKS platform behind an allow-list Argo CD project and sync impersonation, tested on kind in CI · [Golden cage syndrome: Why 80% of Internal Developer Platforms fail](https://platformengineering.org/blog/golden-cage-syndrome-why-internal-developer-platforms-fail) (March 2026), three mistakes in building an internal developer platform and running the platform as a product
 - **Book:** Technical Editor of [Docker and Kubernetes Security](https://dev.to/docker/i-just-published-my-book-docker-and-kubernetes-security-17lo) (2025), a [DevOps Dozen 2025 finalist](https://devops.com/devops-dozen-2025-finalists-announced/) for Best DevOps Book of the Year; Amazon credits me as [Editor](https://www.amazon.com/dp/B0FJY9DJR4)
 - **Cypress:** [Ambassador Spotlight](https://www.cypress.io/blog/cypress-ambassador-spotlight-vladimir-mikhalev) · three articles for [Cypress on DEV](https://dev.to/cypress)
-- **Open source:** [70+ deployment blueprints](https://github.com/heyvaldemar) · [1.9M+ Docker Hub pulls (aws-kubectl)](https://hub.docker.com/r/heyvaldemar/aws-kubectl), the default image of the ECR registry helper in [OpenMetadata's Helm chart](https://github.com/open-metadata/hybrid-ingestion-runner-helm-chart/blob/main/charts/hybrid-ingestion-runner/values.yaml)
+- **Open source:** [70+ deployment blueprints](https://github.com/heyvaldemar) · [1.9M+<!--pn:pulls--> Docker Hub pulls (aws-kubectl)](https://hub.docker.com/r/heyvaldemar/aws-kubectl), the default image of the ECR registry helper in [OpenMetadata's Helm chart](https://github.com/open-metadata/hybrid-ingestion-runner-helm-chart/blob/main/charts/hybrid-ingestion-runner/values.yaml)
 
 ---
 

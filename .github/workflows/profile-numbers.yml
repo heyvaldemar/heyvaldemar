@@ -1,0 +1,125 @@
+name: Profile Numbers
+
+# THE NUMBERS IN THIS PROFILE FOLLOW THE SITE'S, NOT A HAND.
+#
+# Three numbers about Vladimir appear here and on heyvaldemar.com: the Docker
+# Hub pulls of aws-kubectl, the articles on Docker's Official Blog, and the
+# vendor community titles. The site takes them once a day from their sources
+# (Profile Numbers workflow in heyvaldemar-com), keeps them in one file, where
+# a number only goes up and only to what a source showed, and serves it at
+# https://heyvaldemar.com/profile-numbers.json. This job reads that file and
+# brings two things to it, and touches nothing else:
+#
+#   README.md   the number written right before a <!--pn:...--> marker
+#   the description of this repository   the numbers inside its sentence
+#
+# A file that does not look right, a site that does not answer, a marker with
+# no number before it or a number that would go down changes nothing and turns
+# the run red (scripts/profile_numbers.py says which and why). On a day when
+# nothing moved it commits nothing.
+#
+# The description needs a token this workflow does not have: the workflow token
+# cannot change repository settings. Set the repository secret
+# PROFILE_DESCRIPTION_TOKEN to a fine-grained personal access token for this
+# repository only, with the single permission Administration: Read and write.
+# Without it the README still follows and the run says, as a warning, that the
+# description was left as it is.
+#
+# Cron is 09:40 UTC: the site's job runs at 08:20 and Cloudflare Pages needs
+# minutes to serve what it pushes. Run by hand (workflow_dispatch) after a
+# site deploy to bring the profile along at once.
+on:
+  schedule:
+    - cron: "40 9 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".github/workflows/profile-numbers.yml"
+      - "scripts/profile_numbers.py"
+      - "scripts/test_profile_numbers.py"
+      - "README.md"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-numbers-${{ github.event_name == 'pull_request' && github.ref || 'daily' }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    name: Tests, and the README's markers
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Test the rules
+        run: python3 -m unittest discover -s scripts
+
+  refresh:
+    name: Bring the README and the description to the site's numbers
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Test the rules before they are used
+        run: python3 -m unittest discover -s scripts
+
+      - name: Take the site's numbers
+        run: |
+          curl -fsS --retry 3 --retry-delay 5 --retry-all-errors --max-time 30 \
+            -H "Accept: application/json" \
+            -o "$RUNNER_TEMP/profile-numbers.json" \
+            https://heyvaldemar.com/profile-numbers.json
+
+      - name: Bring the README to them
+        id: readme
+        run: |
+          python3 scripts/profile_numbers.py readme --json "$RUNNER_TEMP/profile-numbers.json" README.md | tee "$RUNNER_TEMP/readme-changes.txt"
+          if git diff --quiet -- README.md; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+        shell: bash
+
+      - name: Commit it
+        if: steps.readme.outputs.changed == 'true'
+        env:
+          GIT_AUTHOR_NAME: Vladimir Mikhalev
+          GIT_AUTHOR_EMAIL: 10498744+heyvaldemar@users.noreply.github.com
+          GIT_COMMITTER_NAME: Vladimir Mikhalev
+          GIT_COMMITTER_EMAIL: 10498744+heyvaldemar@users.noreply.github.com
+        run: |
+          git add README.md
+          git commit -q -F - <<EOF
+          profile: the numbers, as the site publishes them
+
+          $(cat "$RUNNER_TEMP/readme-changes.txt")
+
+          From https://heyvaldemar.com/profile-numbers.json by the Profile Numbers workflow (scripts/profile_numbers.py): only the numbers before their pn markers.
+          EOF
+          git push -q origin HEAD:main || { git pull --rebase -q origin main && git push -q origin HEAD:main; }
+
+      - name: Bring the repository description to them
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+          ADMIN_TOKEN: ${{ secrets.PROFILE_DESCRIPTION_TOKEN }}
+        run: |
+          current=$(gh api "repos/$GH_REPO" --jq .description)
+          new=$(printf '%s' "$current" | python3 scripts/profile_numbers.py description --json "$RUNNER_TEMP/profile-numbers.json")
+          if [ "$new" = "$current" ]; then
+            echo "the description already carries the numbers"
+            exit 0
+          fi
+          if [ -z "$ADMIN_TOKEN" ]; then
+            echo "::warning title=description not updated::the numbers moved and the description of this repository still has the old ones; set the PROFILE_DESCRIPTION_TOKEN secret (fine-grained, this repository, Administration: Read and write) or change it by hand"
+            exit 0
+          fi
+          GH_TOKEN="$ADMIN_TOKEN" gh api -X PATCH "repos/$GH_REPO" -f description="$new" --silent
+          echo "description updated: $new"
