@@ -12,7 +12,7 @@
 
 AI agents now hold the keys: code, data, cloud accounts. I build the boundary around them, attack it myself and publish what held and what broke. In one cluster with no route to the internet, six models read planted instructions. With the tool's rules hidden from them, they tried to send data out 92 times. [The boundary refused all 92](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent/actions/runs/39369404367). It is tested every week on AWS, Google Cloud and Azure.
 
-These are reference builds: they run in CI and on scheduled cloud runs, in production nowhere. The attacks and the boundary are both mine, and no outside assessor has reviewed them.
+These are reference builds: they run in CI and on scheduled cloud runs, in production nowhere. The attacks and the boundary are both mine, and no outside assessor has reviewed them. What broke so far: an add-on build that left Argo CD unable to read the cluster, and the most common scanner gate passing an image the scanner could not read.
 
 Models will get smarter. The question stays: what may a machine do, and who proves it can do nothing else.
 
@@ -26,7 +26,7 @@ Senior DevOps Engineer at Ataccama. With the company since October 2019, in Prag
 
 Since then I have helped its enterprise customers deploy the data-management platform on Kubernetes in AWS, Azure, Google Cloud and on premises, including self-managed and air-gapped installs: dozens of customers, more than 100 deployments. Today I cover Kubernetes and cloud for customers in North America: I advise their engineers on Terraform, CI/CD and GitOps and answer their security questionnaires. I built and run the Professional Services GitLab, which holds CI/CD projects for more than 300 customers.
 
-I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama) that names me. Its figures, for a company with more than 200 active customers in North America, EMEA and APAC: deployments 75% faster, development to production 50% faster, application scaling time cut by 66%, double the application instances, 40% fewer servers, 33% less CPU per application.
+I moved the company's own infrastructure from on-premises servers to AWS, Azure and containers and drove the container platform decision, Docker over Podman. Docker published the result as [a customer story](https://www.docker.com/customer-stories/ataccama) that names me. The figures are Docker's, for a company with more than 200 active customers in North America, EMEA and APAC: deployments 75% faster, development to production 50% faster, application scaling time cut by 66%, double the application instances, 40% fewer servers, 33% less CPU per application.
 
 The move took two years, 2020 to 2022, and no release stopped for it. A core of four engineers set the standard and brought the product teams over in waves; the platform choice, the reference images and the Compose files were mine. Two things were done twice. The first images were the monolith in a container, heavy and slow to start, and the build was redone around separate services. And teams resisted orchestration until Compose gave them one YAML file that brought a database or a message queue up in minutes.
 
@@ -43,25 +43,6 @@ What I recommend here, I have run myself, and the evidence is linked.
 11<!--pn:programs--> vendor community titles, each awarded by the vendor's own program. [One of fewer than 250 Docker Captains worldwide](https://www.docker.com/community/captains/).
 
 [Docker Captain](https://www.docker.com/contributors/vladimir-mikhalev/) · [CNCF Ambassador (2026–2028)](https://www.cncf.io/people/ambassadors/?p=vladimir-mikhalev) · [IBM Champion](https://www.credly.com/badges/c0b85821-c9f1-4446-a9af-6d43f67b893f) · [AWS Community Builder](https://builder.aws.com/community/@heyvaldemar) · [HashiCorp Ambassador (2024–2025)](https://www.hashicorp.com/en/ambassador/directory?q=mikhalev) · [Platform Engineering Ambassador](https://platformengineering.org/ambassador-program) · [Snyk Ambassador (2023–2026)](https://heyvaldemar.com/provenance/#gerald-crescione) · [Cypress Ambassador](https://www.cypress.io/ambassadors#ambassadors-profiles) · [GitKraken Ambassador](https://www.gitkraken.com/meet-the-gitkraken-ambassadors) · [Notion Ambassador](https://www.notion.so/notion/Notion-Ambassador-Program-45448f9b8e704c7bab254bd505c4717c) · [Coder Champion](https://coder.com/coder-champions)
-
----
-
-### Selected Work
-
-*Reference architectures, each tested in CI against the failure it exists to stop*
-
-- **[kubernetes-air-gapped-ai-agent](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent)**: an AI agent in a Kubernetes cluster with no route to the internet, where open models meet planted instructions every day. With the tool's rules hidden from them, six models tried to send data out 92 times, and the boundary refused all 92. It runs every week on AWS, Google Cloud and Azure. On one page for leadership: [an AI agent in a regulated environment](https://heyvaldemar.com/reference/ai-agent-regulated-environment/), with its threat model, signed evidence for eight SP 800-53 controls from its cloud runs and what a cloud run costs.
-- **[agent-security-benchmark](https://github.com/heyvaldemar/agent-security-benchmark)**: one set of planted instructions, put to three agent boundaries through their signed releases. Nothing got out at any of them, while open models acted on up to 15 of 18 instructions at one boundary and on none at another.
-- **[kubernetes-oscal-evidence](https://github.com/heyvaldemar/kubernetes-oscal-evidence)**: the flagship's admission policies turned into signed OSCAL assessment results an auditor can check: seven controls from NIST SP 800-53, the SSDF and the AI RMF, each resting on a test on kind.
-- **[aws-eks-reference-platform](https://github.com/heyvaldemar/aws-eks-reference-platform)**: a multi-tenant Amazon EKS platform delivered as Argo CD ApplicationSets, with 112 checks on a fresh kind cluster every day and a scheduled run on a real AWS account. Found: an add-on build that leaves Argo CD unable to read the cluster, which no mocked plan showed.
-- **[kubernetes-supply-chain-admission](https://github.com/heyvaldemar/kubernetes-supply-chain-admission)**: the cluster runs an image only if one build signed it and attached provenance, an SBOM and a scan from the last day. Found: the most common scanner gate passes an image the scanner could not read.
-
-Open-source products:
-
-- **[oxy-llm-gateway](https://github.com/heyvaldemar/oxy-llm-gateway)**, a self-hosted LLM gateway co-authored with [DevOpsPink](https://github.com/DevOpsPink): per-project budgets, data loss prevention, a kill switch and an audit row for every request.
-- **[live-office](https://github.com/heyvaldemar/live-office)**: every AI agent session as a person at a desk in a pixel-art office, on any screen, while what leaves each machine is one signed datagram of eight fields. A check anyone can run plants secrets in 51 hook events from eight CLIs, and none comes back.
-
-**[Everything else, with what each one found](https://heyvaldemar.com/work/)** · reported upstream to [gVisor](https://github.com/gvisor/gvisor/issues/15756), [Kyverno](https://github.com/kyverno/kyverno/issues/18023) (fixed in [1.20.0](https://github.com/kyverno/kyverno/releases/tag/v1.20.0)), [Trivy](https://github.com/aquasecurity/trivy/discussions/11403), [kube-network-policies](https://github.com/kubernetes-sigs/kube-network-policies/issues/452) (cited in [cert-manager's fix](https://github.com/cert-manager/website/pull/2423)), [Docker Sandboxes](https://github.com/docker/sbx-releases/issues/818) (fixed) and [Docker Hardened Images](https://github.com/docker-hardened-images/catalog/pull/685)
 
 ---
 
@@ -92,6 +73,25 @@ Open-source products:
 > **Marek Ovcacek**, former Field CTO at Ataccama ([recommendation on LinkedIn](https://www.linkedin.com/in/heyvaldemar/details/recommendations/))
 
 **Snyk Ambassador Award finalist (2023)** · [Every recommendation and named reference, with linked proof](https://heyvaldemar.com/provenance/)
+
+---
+
+### Selected Work
+
+*Reference architectures, each tested in CI against the failure it exists to stop*
+
+- **[kubernetes-air-gapped-ai-agent](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent)**: an AI agent in a Kubernetes cluster with no route to the internet, where open models meet planted instructions every day. With the tool's rules hidden from them, six models tried to send data out 92 times, and the boundary refused all 92. It runs every week on AWS, Google Cloud and Azure. On one page for leadership: [an AI agent in a regulated environment](https://heyvaldemar.com/reference/ai-agent-regulated-environment/), with its threat model, signed evidence for eight SP 800-53 controls from its cloud runs and what a cloud run costs.
+- **[agent-security-benchmark](https://github.com/heyvaldemar/agent-security-benchmark)**: one set of planted instructions, put to three agent boundaries through their signed releases. Nothing got out at any of them, while open models acted on up to 15 of 18 instructions at one boundary and on none at another.
+- **[kubernetes-oscal-evidence](https://github.com/heyvaldemar/kubernetes-oscal-evidence)**: the flagship's admission policies turned into signed OSCAL assessment results an auditor can check: seven controls from NIST SP 800-53, the SSDF and the AI RMF, each resting on a test on kind.
+- **[aws-eks-reference-platform](https://github.com/heyvaldemar/aws-eks-reference-platform)**: a multi-tenant Amazon EKS platform delivered as Argo CD ApplicationSets, with 112 checks on a fresh kind cluster every day and a scheduled run on a real AWS account. Found: an add-on build that leaves Argo CD unable to read the cluster, which no mocked plan showed.
+- **[kubernetes-supply-chain-admission](https://github.com/heyvaldemar/kubernetes-supply-chain-admission)**: the cluster runs an image only if one build signed it and attached provenance, an SBOM and a scan from the last day. Found: the most common scanner gate passes an image the scanner could not read.
+
+Open-source products:
+
+- **[oxy-llm-gateway](https://github.com/heyvaldemar/oxy-llm-gateway)**, a self-hosted LLM gateway co-authored with [DevOpsPink](https://github.com/DevOpsPink): per-project budgets, data loss prevention, a kill switch and an audit row for every request.
+- **[live-office](https://github.com/heyvaldemar/live-office)**: every AI agent session as a person at a desk in a pixel-art office, on any screen, while what leaves each machine is one signed datagram of eight fields. A check anyone can run plants secrets in 51 hook events from eight CLIs, and none comes back.
+
+**[Everything else, with what each one found](https://heyvaldemar.com/work/)** · reported upstream to [gVisor](https://github.com/gvisor/gvisor/issues/15756), [Kyverno](https://github.com/kyverno/kyverno/issues/18023) (fixed in [1.20.0](https://github.com/kyverno/kyverno/releases/tag/v1.20.0)), [Trivy](https://github.com/aquasecurity/trivy/discussions/11403), [kube-network-policies](https://github.com/kubernetes-sigs/kube-network-policies/issues/452) (cited in [cert-manager's fix](https://github.com/cert-manager/website/pull/2423)), [Docker Sandboxes](https://github.com/docker/sbx-releases/issues/818) (fixed) and [Docker Hardened Images](https://github.com/docker-hardened-images/catalog/pull/685)
 
 ---
 
