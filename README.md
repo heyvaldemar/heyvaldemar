@@ -18,6 +18,14 @@ Models will get smarter. The question stays: what may a machine do, and who prov
 
 ---
 
+### Results, in Business Terms
+
+- **Faster releases on fewer servers.** I moved a software company of 501 to 1,000 people from its own servers to AWS, Azure and containers, and no release stopped for it. [Docker's customer story](https://www.docker.com/customer-stories/ataccama) gives the figures: deployments 75% faster, development to production 50% faster, 40% fewer servers.
+- **Customer delivery that repeats.** More than 100 Kubernetes deployments for dozens of enterprise customers since 2019, in three clouds, on premises and air-gapped, and one GitLab with CI/CD projects for more than 300 customers. The North American headquarters' infrastructure moved with zero downtime.
+- **Private AI at an eighth of the cost per call.** Inside the closed boundary, an NVIDIA L4 served 1,029 calls a minute against about 32 on the CPU, at $0.013 per thousand calls against $0.104. My own measurement, with eight callers at once ([run](https://github.com/heyvaldemar/kubernetes-air-gapped-ai-agent/actions/runs/40052214040)).
+
+---
+
 ### Production Background
 
 *Where the decisions come from*
